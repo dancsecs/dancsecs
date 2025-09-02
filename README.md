@@ -74,3 +74,12 @@ All projects available at: *[https://github.com/dancsecs]*
 - Global team leadership and mentoring  
 - Documentation and clarity of communication  
 - Deep commitment to ethical, human-centered technology 
+
+---
+
+## Dedication
+
+These projects are dedicated to Reem.
+Your brilliance, courage, and quiet strength continue to inspire me.
+Every line is written in gratitude for the light and hope you brought into my
+life.
